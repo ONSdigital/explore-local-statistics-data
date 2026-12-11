@@ -1,5 +1,5 @@
 {
-  "_note": "This file was last modified on 05/11/2026 at 12:54",
+  "_note": "This file was last modified on 11/12/2026 at 07:19",
 
     "ess-beta-metadata": {
       "shared": {
@@ -8,7 +8,7 @@
         "subText": "in £ millions, 2024 prices",
         "decimalPlaces": 1,
         "experimentalStatistic": "T",
-        "sourceDate": "05/12/2025",
+        "sourceDate": "07/12/2026",
         "sourceURL": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/previousreleases",
         "sourceOrg": "Office for National Statistics",
         "standardised": "F"
@@ -16,22 +16,22 @@
   
       "Air pollution regulating": {
         "label": "Air pollution regulating",
-        "subtitle": "Estimated value of pollution removal by natural habitats (£ millions, 2024 prices)",
-        "longDescription": "This indicator shows the contribution of natural habitats in removing pollutants from the atmosphere (official statistics in development), in the United Kingdom, for 2005 to 2024.",
+        "subtitle": "Estimated value of pollution removal by natural habitats (£ millions, 2025 prices)",
+        "longDescription": "This indicator shows the contribution of natural habitats in removing pollutants from the atmosphere (official statistics in development), in the United Kingdom, for 2005 to 2025.",
         "caveats": "This data includes all pollutants and all habitats.\n\nPlease refer to the [UK natural capital accounts quality and methods guide](https://www.ons.gov.uk/economy/environmentalaccounts/methodologies/uknaturalcapitalaccountsqualityandmethodsguide) for more information."
         },
  
       "Greenhouse gas regulating": {
         "label": "Greenhouse gas regulating",
-        "subtitle": "Estimated value of the net territorial greenhouse gases removed from the atmosphere or emitted by natural habitats (£ million, 2024 prices)",
-        "longDescription": "This indicator shows the estimated value of territorial greenhouse gas removals, in carbon dioxide equivalent (CO2e), from the atmosphere by natural habitats (official statistics in development), in the United Kingdom, for 2005 to 2023.",
+        "subtitle": "Estimated value of the net territorial greenhouse gases removed from the atmosphere or emitted by natural habitats (£ millions, 2025 prices)",
+        "longDescription": "This indicator shows the estimated value of territorial greenhouse gas removals, in carbon dioxide equivalent (CO2e), from the atmosphere by natural habitats (official statistics in development), in the United Kingdom, for 2005 to 2024.",
         "caveats": "This data includes all habitats.\n\nLocal greenhouse gas regulating estimates are produced through local authority modelling of national estimates and are not specific to the land management of each authority.\n\nGreenhouse gas regulating estimates measure the net greenhouse gas emitted and absorbed. A positive value indicates more greenhouse gas is absorbed than emitted by nature in the Local Authority, while a negative value indicates more greenhouse gas is emitted than absorbed.\n\nThis indicator uses the territorial measure of greenhouse gas emissions. See [Measuring UK greenhouse gas emissions](https://www.ons.gov.uk/economy/environmentalaccounts/methodologies/measuringukgreenhousegasemissions) for details on the different measures.\n\nPlease refer to the [UK natural capital accounts quality and methods guide](https://www.ons.gov.uk/economy/environmentalaccounts/methodologies/uknaturalcapitalaccountsqualityandmethodsguide) for more information."
       },
       
       "Urban heat regulating": {
         "label": "Urban heat regulating",
-        "subtitle": "Estimated value of cooling provided by natural habitats in urban areas (£ millions, 2024 prices)",
-        "longDescription": "This indicator shows the estimated the value of green spaces (for example, woodlands, private gardens, parks, and grassland) and blue spaces (for example, rivers, canals, lakes and ponds) that can cool down built-up environments on hot days (official statistics in development), in Great Britain, for 1998 to 2024.",
+        "subtitle": "Estimated value of cooling provided by natural habitats in urban areas (£ millions, 2025 prices)",
+        "longDescription": "This indicator shows the estimated the value of green spaces (for example, woodlands, private gardens, parks, and grassland) and blue spaces (for example, rivers, canals, lakes and ponds) that can cool down built-up environments on hot days (official statistics in development), in Great Britain, for 1998 to 2025.",
         "caveats": "Hot days are defined as days with a maximum temperature of 28 degrees Celsius and above.\n\nThe UK and country level values for the number of hot days are the sum of the number of hot days per local authority.\n\nThere are two parts to the calculation of annual value. The value that nature provides in work productivity savings during hot days and savings on air conditioning. The air conditioning value is based on a model from 2014 and we assume a flat time series for this contribution. When there are no hot days for a local authority, this means that the only value comes from the air conditioning value.\n\nThese values have been rounded to 1 decimal place. Some Local Authorities with 0 values may have an annual and asset value that are hidden by being rounded to 1 decimal place. Please view the Natural Capital Accounts [Detailed Summary Tables](https://www.ons.gov.uk/economy/environmentalaccounts/datasets/uknaturalcapitalaccountsdetailedsummarytables) for the full details.\n\nPlease refer to the [UK natural capital accounts quality and methods guide](https://www.ons.gov.uk/economy/environmentalaccounts/methodologies/uknaturalcapitalaccountsqualityandmethodsguide) for more information."
       }
     }
